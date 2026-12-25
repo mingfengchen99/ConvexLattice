@@ -1,0 +1,22 @@
+# Lake build products and dependency checkouts
+.lake/
+*.olean
+*.olean.*
+*.ilean
+*.trace
+*.profraw
+
+# Local verification transcripts and release archives
+/Verification.txt
+*.log
+*.zip
+*.zip.sha256
+
+# Editor, OS and local environment files
+.DS_Store
+.vscode/
+.idea/
+*~
+*.swp
+.env
+.env.*

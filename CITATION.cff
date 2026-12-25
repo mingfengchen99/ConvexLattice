@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Cite the paper for the mathematical results. For the Lean proofs, also identify the version or commit of ConvexLattice that you checked."
+title: "ConvexLattice: Lean 4 proofs for lattice points on strictly convex graphs"
+type: software
+authors:
+  - name: "mingfengchen99"
+    website: "https://github.com/mingfengchen99"
+version: "0.1.0"
+references:
+  - type: unpublished
+    title: "Lattice points on strictly convex C⁴ graphs"
+    authors:
+      - family-names: Chen
+        given-names: Mingfeng
+      - family-names: Xi
+        given-names: Yakun
+      - family-names: Yang
+        given-names: Xuerui
