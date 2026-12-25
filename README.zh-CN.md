@@ -7,7 +7,7 @@
 给定 $[0,1]$ 上的严格凸函数 $f$ 和实数 $N\ge2$，将图像沿两个坐标轴同时放大 $N$ 倍，所得格点数为
 
 $$
-S_N(f)=\#\{x\in\mathbb Z\mid 0\le x\le N,\ Nf(x/N)\in\mathbb Z\}.
+S_N(f)=\left|\lbrace x\in\mathbb{Z}\mid 0\le x\le N,\quad Nf(x/N)\in\mathbb{Z}\rbrace\right|.
 $$
 
 ## 数学结果
@@ -20,14 +20,14 @@ $$
 | 结果 | 严格凸性之外的条件 | $\alpha$ |
 | --- | --- | --- |
 | [定理 1.1](ConvexGraph/Paper.lean) | $C^4$ 且 $B_4(f)\le B$，或 $C^3$ 且 $B_3(f)\le B$ 并且 $f'''$ 的 Lipschitz 常数至多为 $B$ | $1/2$ |
-| [定理 1.2](ConvexGraph/Paper.lean) | $C^3$ 且 $B_3(f)+\operatorname{Var}_{[0,1]}(f''')\le B$ | $1/2$ |
+| [定理 1.2](ConvexGraph/Paper.lean) | $C^3$ 且 $B_3(f)+\mathrm{Var}_{[0,1]}(f''')\le B$ | $1/2$ |
 | [定理 9.1](ConvexGraph/C3Main.lean) | $C^3$ 且 $B_3(f)\le B$ | $4/7$ |
 
 [命题 8.1](ConvexGraph/Endpoint.lean) 构造了一个固定的 $C^\infty$ 严格凸函数，满足 $B_4(f)\le1$ 且在 $[0,1)$ 上有 $f''>0$。
 存在固定常数 $c>0$，使无穷多个完全平方数 $N$ 满足
 
 $$
-S_N(f)\ge c\,\frac{\sqrt{N\log N}}{\log\log N}.
+S_N(f)\ge \frac{c\sqrt{N\log N}}{\log\log N}.
 $$
 
 [中文证明指南](docs/ProofGuide.zh-CN.md) 列出了论文与源码的对应关系，包括[引理 4.1 的系数估计](ConvexGraph/Lemma41.lean)和[引理 5.1 的有理方向](ConvexGraph/Lemma51.lean)。

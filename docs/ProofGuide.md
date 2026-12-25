@@ -12,7 +12,7 @@ The lower bound in §8 has its own construction.
 For real $N\ge 2$ and a strictly convex function on $[0,1]$, put
 
 $$
-S_N(f)=\#\{x\in\mathbb Z\mid 0\le x\le N,\ Nf(x/N)\in\mathbb Z\},
+S_N(f)=\left|\lbrace x\in\mathbb{Z}\mid 0\le x\le N,\quad Nf(x/N)\in\mathbb{Z}\rbrace\right|,
 \qquad B_k(f)=\max_{0\le r\le k}\lVert f^{(r)}\rVert_\infty.
 $$
 
@@ -27,7 +27,7 @@ Under the indicated hypotheses, $S_N(f)\le C N^{\alpha+\varepsilon}$.
 | Result | Hypotheses in addition to strict convexity | $\alpha$ |
 | --- | --- | --- |
 | [`theorem_1_1_explicit`](../ConvexGraph/Paper.lean) | $C^4$ with $B_4(f)\le B$, or $C^3$ with $B_3(f)\le B$ and $f'''$ Lipschitz with constant $B$ | $1/2$ |
-| [`theorem_1_2_explicit`](../ConvexGraph/Paper.lean) | $C^3$ with $B_3(f)+\operatorname{Var}_{[0,1]}(f''')\le B$ | $1/2$ |
+| [`theorem_1_2_explicit`](../ConvexGraph/Paper.lean) | $C^3$ with $B_3(f)+\mathrm{Var}_{[0,1]}(f''')\le B$ | $1/2$ |
 | [`theorem_9_1_explicit`](../ConvexGraph/C3Main.lean) | $C^3$ with $B_3(f)\le B$ | $4/7$ |
 
 The two alternatives in Theorem 1.1 share a single constant. No upper bound assumes a positive lower bound on $f''$.
@@ -56,7 +56,7 @@ $z^{\lfloor i/2\rfloor} U^{i\bmod 2} V^r$ for $i+r\le j$.
 
 [`Packing.lemma_4_1_coefficients`](../ConvexGraph/Lemma41.lean) fixes $D$, $\eta>0$ and $b\ge1$ before choosing $j_0>D$ and $C>0$.
 For $j\ge j_0$ and $e\le D$, assume $N\ge1$, $q>0$, $0<P\le h$, $qP\le1$ and $h/P\le bN$.
-Given a primitive degree-$e$ polynomial irreducible over $\mathbb Q$ with more than $ej$ integer zeros in the tube at distinct abscissae,
+Given a primitive polynomial of degree $e$ irreducible over $\mathbb Q$ with more than $ej$ integer zeros in the tube at distinct abscissae,
 the adapted expansion is unique and every coefficient satisfies $|c_i|\le C N^\eta(qP)^e$.
 
 - [Bézout](../ConvexGraph/Bezout.lean) uses interpolation and a dimension count to identify the evaluation kernel with the multiples of the factor. Irreducibility over $\mathbb Q$ suffices here.
@@ -102,14 +102,14 @@ Both the sum condition of Theorem 1.2 and each alternative in Theorem 1.1 imply 
 There exists $c>0$ such that infinitely many perfect squares $N$ satisfy $\log N>1$ and
 
 $$
- S_N(f)\ge c\,\frac{\sqrt{N\log N}}{\log\log N}.
+ S_N(f)\ge \frac{c\sqrt{N\log N}}{\log\log N}.
 $$
 
 [ArcLengths](../ConvexGraph/ArcLengths.lean) uses a different dyadic partition with $\sum_{i\ge0}3u_i^2=1$ and successive width ratios $1,1/2,1/4$.
 [JoinTemplate](../ConvexGraph/JoinTemplate.lean) smooths all three types of join with positive second derivative.
 [ChartMatch](../ConvexGraph/ChartMatch.lean) preserves the middle half of each parameter interval.
 [ChartBounds](../ConvexGraph/ChartBounds.lean) and [ArcExtend](../ConvexGraph/ArcExtend.lean) extend every positive-order derivative by zero at $1$ and normalize the function by a fixed positive integer $d$.
-For $L=3d\,16^m$, [ArcLower](../ConvexGraph/ArcLower.lean) counts at least $(L/2)\sum_{i<m}u_i$ points at $N=L^2$. Only the dilation varies.
+For $L=3d\cdot 16^m$, [ArcLower](../ConvexGraph/ArcLower.lean) counts at least $(L/2)\sum_{i<m}u_i$ points at $N=L^2$. Only the dilation varies.
 
 ## §9. General $C^3$ graphs
 

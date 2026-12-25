@@ -7,7 +7,7 @@ Lean 4 proofs of the lattice point estimates in *Lattice points on strictly conv
 For a strictly convex function $f$ on $[0,1]$ and a real dilation $N\ge 2$, the quantity of interest is
 
 $$
-S_N(f)=\#\{x\in\mathbb Z\mid 0\le x\le N,\ Nf(x/N)\in\mathbb Z\}.
+S_N(f)=\left|\lbrace x\in\mathbb{Z}\mid 0\le x\le N,\quad Nf(x/N)\in\mathbb{Z}\rbrace\right|.
 $$
 
 ## Results
@@ -20,14 +20,14 @@ The bounds require no uniform positive lower bound on $f''$.
 | Result | Hypotheses in addition to strict convexity | $\alpha$ |
 | --- | --- | --- |
 | [Theorem 1.1](ConvexGraph/Paper.lean) | $C^4$ with $B_4(f)\le B$, or $C^3$ with $B_3(f)\le B$ and $f'''$ Lipschitz with constant $B$ | $1/2$ |
-| [Theorem 1.2](ConvexGraph/Paper.lean) | $C^3$ with $B_3(f)+\operatorname{Var}_{[0,1]}(f''')\le B$ | $1/2$ |
+| [Theorem 1.2](ConvexGraph/Paper.lean) | $C^3$ with $B_3(f)+\mathrm{Var}_{[0,1]}(f''')\le B$ | $1/2$ |
 | [Theorem 9.1](ConvexGraph/C3Main.lean) | $C^3$ with $B_3(f)\le B$ | $4/7$ |
 
 [Proposition 8.1](ConvexGraph/Endpoint.lean) gives one fixed strictly convex $C^\infty$ function
 with $B_4(f)\le1$ and $f''>0$ on $[0,1)$. For some fixed $c>0$ and infinitely many perfect squares $N$,
 
 $$
-S_N(f)\ge c\,\frac{\sqrt{N\log N}}{\log\log N}.
+S_N(f)\ge \frac{c\sqrt{N\log N}}{\log\log N}.
 $$
 
 The [proof guide](docs/ProofGuide.md) connects the paper to the code, including [coefficient packing](ConvexGraph/Lemma41.lean) and [rational directions](ConvexGraph/Lemma51.lean).
